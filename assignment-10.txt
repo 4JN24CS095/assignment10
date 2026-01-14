@@ -1,0 +1,10 @@
+git config --global user.name Mohammed Zain
+git config --global user.email zainninja7@gmail.com
+git init
+git add jan.c
+git commit -m "Added jan.c"
+git add feb.c
+git commit -m "Added feb.c"
+git add march.c
+git commit -m "Added march.c"
+git log --author="Mohammed Zain" --since="2023-01-09" --until="2026-01-14"
